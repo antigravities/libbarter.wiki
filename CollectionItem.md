@@ -1,3 +1,5 @@
+Returned as part of an array from [Barter.getCollection](Barter#async-collectionitem-getcollectionstring-user-string-type--t)
+
 ## Properties (example object)
 ```
 CollectionItem {
