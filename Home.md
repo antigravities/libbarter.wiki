@@ -1,1 +1,1 @@
-Welcome to the libbarter wiki!
+This wiki contains the documentation to libbarter. You're probably looking for the entry point, [Barter](Barter).
