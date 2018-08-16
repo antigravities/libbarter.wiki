@@ -1,0 +1,17 @@
+## new Barter(Number cacheTime = 300, String? myCookie)
+Create a new Barter instance. Set `myCookie` to run actions in the context of your user account.
+
+## async [User](User) getUser(String? id)
+Get a [User](User) based on their hex ID. If you have set a cookie, omit the `id` value to get your own profile.
+
+## async [LimitedOffer](LimitedOffer)[] getOffers(String? id)
+Get a list of a user's [LimitedOffer](LimitedOffer)s based on their hex ID. If you have set a cookie, omit the `id` value to get your own offers.
+
+## async [Offer](Offer) getOffer(Number id)
+Get an [Offer](Offer) based on its ID.
+
+## async [CollectionItem](CollectionItem)[] getCollection(String? user, String type = "t")
+Get the Collection of a User. Values for `type` generally are `t`, `w`, and `l`.
+
+## async [Item](Item) getItem(Number id)
+Get an Item based on its ID.
