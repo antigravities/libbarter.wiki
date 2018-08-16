@@ -15,3 +15,6 @@ Get the Collection of a User. Values for `type` generally are `t`, `w`, and `l`.
 
 ## async [Item](Item) getItem(Number id)
 Get an Item based on its ID.
+
+## [GlobalOfferCollector](GlobalOfferCollector) getGlobalOfferCollector(Number pollTime = 30000)
+Periodically gets the global offer index and will notify you of new or updated offers. See [GlobalOfferCollector](GlobalOfferCollector) for details.
