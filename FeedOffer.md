@@ -1,4 +1,4 @@
-Returned as a response to an [OfferCollector](OfferCollector)
+Returned as a response to a [GlobalOfferCollector](GlobalOfferCollector)
 
 ## Properties (example object)
 ```
