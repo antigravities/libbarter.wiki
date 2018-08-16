@@ -1,5 +1,7 @@
+The "landing point" of all API calls
+
 ## new Barter(Number cacheTime = 300, String? myCookie)
-Create a new Barter instance. Set `myCookie` to run actions in the context of your user account.
+Create a new instance. Set `myCookie` to run actions in the context of your user account.
 
 ## async [User](User) getUser(String? id)
 Get a [User](User) based on their hex ID. If you have set a cookie, omit the `id` value to get your own profile.
