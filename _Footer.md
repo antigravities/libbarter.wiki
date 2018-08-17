@@ -1,0 +1,1 @@
+###### [libbarter](https://github.com/antigravities/libbarter) was made with &hearts; by [Cutie Caf&eacute;](https://cutie.cafe). [Licensed under the GNU LGPL v3](https://www.gnu.org/licenses/lgpl-3.0.en.html)
