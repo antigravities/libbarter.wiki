@@ -20,3 +20,6 @@ Get an Item based on its ID.
 
 ## [GlobalOfferCollector](GlobalOfferCollector) getGlobalOfferCollector(Number pollTime = 30000)
 Periodically gets the global offer index and will notify you of new or updated offers. See [GlobalOfferCollector](GlobalOfferCollector) for details.
+
+## async [User](User) getUserBySteamID(String steamid)
+Gets a User from a Steam ID, using /steam/xxxx/json.
