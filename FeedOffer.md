@@ -1,3 +1,5 @@
+###### extends AbstractOffer
+
 Returned as a response to a [GlobalOfferCollector](GlobalOfferCollector)
 
 ## Properties (example object)
