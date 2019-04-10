@@ -23,4 +23,4 @@ User {
 ```
 
 ## toString()
-Returns a human-readable string of this User, usually in the form of "Persona (steamid)".
+Returns a human-readable string of this User, usually in the form of "hexid (steamid)".
