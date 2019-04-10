@@ -25,7 +25,5 @@ Offer {
 }
 ```
 
-## Methods
-
-### String toString(bool showMetadata = true)
+## String toString(bool showMetadata = true)
 Get a human-readable representation of this Offer, optionally with item metadata (cards, WL/Ts, etc...)
