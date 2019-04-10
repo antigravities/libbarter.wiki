@@ -6,7 +6,7 @@ Create a new instance. Set `myCookie` to run actions in the context of your user
 ## async [User](User) getUser(String? id)
 Get a [User](User) based on their hex ID. If you have set a cookie, omit the `id` value to get your own profile.
 
-## async [LimitedOffer](LimitedOffer)[] getOffers(String? id)
+## async Object<String, [LimitedOffer](LimitedOffer)> getOffers(String? id)
 Get a list of a user's [LimitedOffer](LimitedOffer)s based on their hex ID. If you have set a cookie, omit the `id` value to get your own offers.
 
 ## async [Offer](Offer) getOffer(Number id)
