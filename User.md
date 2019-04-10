@@ -22,5 +22,5 @@ User {
 }
 ```
 
-## toString()
+## String toString()
 Returns a human-readable string of this User, usually in the form of "hexid (steamid)".
