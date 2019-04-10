@@ -12,7 +12,7 @@ Item {
      appid: 212680,
      achievements: 0,
      cards: 8,
-     cards_marketable: true,
+     cards_marketable: true, // Whether this app has been banned or not
      trailer:
       { base: 'https://steamcdn-a.akamaihd.net/steam/apps/82021/movie480',
         webm:
