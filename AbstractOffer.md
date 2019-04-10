@@ -1,0 +1,1 @@
+Parent class of all offers. Soon&trade;, this will include methods for acting on offers.
