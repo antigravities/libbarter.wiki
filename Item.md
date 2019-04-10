@@ -1,4 +1,4 @@
-Returned from Barter.getItem()
+Returned from [Barter.getItem()](https://github.com/antigravities/libbarter/wiki/Barter#async-item-getitemnumber-id)
 
 ## Properties (example object)
 ```
