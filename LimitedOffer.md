@@ -19,5 +19,6 @@ LimitedOffer {
   declineReason: null,
   failureReasons: { to: null, from: null },
   url: 'https://barter.vg/u/my/4318',
-  status: 'completed' }
+  status: 'completed'
+}
 ```
