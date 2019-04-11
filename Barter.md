@@ -1,4 +1,4 @@
-The "landing point" of all API calls. This is where all of the data comes from. You shouldn't try instantiating any of the attached classes yourself.
+The "landing point" of all API calls. This is where all of the base data comes from. You shouldn't try instantiating any of the attached classes yourself.
 
 ## new Barter(Number cacheTime = 300, String? myCookie)
 Create a new instance. Set `myCookie` to run actions in the context of your user account.
