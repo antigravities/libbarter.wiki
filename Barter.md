@@ -23,3 +23,6 @@ Periodically gets the global offer index and will notify you of new or updated o
 
 ## async [User](User) getUserBySteamID(String steamid)
 Gets a User from a Steam ID, using /steam/xxxx/json.
+
+## [Firehose](Firehose) getFirehose(String target, String[] ignore)
+Get a Firehose. `target` is usually `wishlists`, `libraries`, or `tradables`.
