@@ -18,11 +18,11 @@ Get the Collection of a User. Values for `type` generally are `t`, `w`, and `l`.
 ## async [Item](Item) getItem(Number id)
 Get an Item based on its ID.
 
-## [GlobalOfferCollector](GlobalOfferCollector) getGlobalOfferCollector(Number pollTime = 30000)
+## [GlobalOfferCollector](GlobalOfferCollector) getGlobalOfferCollector(Number pollTime = 30000, String[] cache = [])
 Periodically gets the global offer index and will notify you of new or updated offers. See [GlobalOfferCollector](GlobalOfferCollector) for details.
 
 ## async [User](User) getUserBySteamID(String steamid)
 Gets a User from a Steam ID, using /steam/xxxx/json.
 
-## [Firehose](Firehose) getFirehose(String target, String[] ignore, Number pollTime)
+## [Firehose](Firehose) getFirehose(String target, String[] ignore = [], Number pollTime = 300000)
 Get a Firehose. `target` is usually `wishlists`, `libraries`, or `tradables`.
